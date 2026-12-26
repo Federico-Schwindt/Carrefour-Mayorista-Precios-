@@ -1,0 +1,2566 @@
+{
+  "runs": [
+    {
+      "at": "2026-12-26T13:59:23.390Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5191,
+          "changes": 1,
+          "alerts": 23,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10323,
+          "changes": 13,
+          "alerts": 4,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1912,
+        "strong": 21,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 485292
+    },
+    {
+      "at": "2026-12-26T06:57:42.363Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5202,
+          "changes": 416,
+          "alerts": 75,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10344,
+          "changes": 40,
+          "alerts": 15,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1927,
+        "strong": 21,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 197340
+    },
+    {
+      "at": "2026-12-26T00:51:49.656Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5202,
+          "changes": 279,
+          "alerts": 254,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10348,
+          "changes": 2,
+          "alerts": 7,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2012,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 199514
+    },
+    {
+      "at": "2026-12-25T20:46:08.034Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5201,
+          "changes": 0,
+          "alerts": 2,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10348,
+          "changes": 12,
+          "alerts": 7,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1899,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 183151
+    },
+    {
+      "at": "2026-12-25T15:27:23.462Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5202,
+          "changes": 0,
+          "alerts": 2,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10349,
+          "changes": 12,
+          "alerts": 9,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1900,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 204101
+    },
+    {
+      "at": "2026-12-25T07:53:23.164Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5209,
+          "changes": 404,
+          "alerts": 54,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10335,
+          "changes": 19,
+          "alerts": 23,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1890,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 188918
+    },
+    {
+      "at": "2026-12-25T01:03:03.735Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5210,
+          "changes": 0,
+          "alerts": 28,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10339,
+          "changes": 1,
+          "alerts": 9,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2050,
+        "strong": 39,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 168188
+    },
+    {
+      "at": "2026-12-24T20:46:32.494Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5216,
+          "changes": 2,
+          "alerts": 40,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10353,
+          "changes": 21,
+          "alerts": 17,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2055,
+        "strong": 39,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 185531
+    },
+    {
+      "at": "2026-12-24T15:23:31.895Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5233,
+          "changes": 7,
+          "alerts": 52,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10442,
+          "changes": 23,
+          "alerts": 28,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2056,
+        "strong": 39,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 182655
+    },
+    {
+      "at": "2026-12-24T07:41:11.160Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 4985,
+          "changes": 210,
+          "alerts": 114,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10341,
+          "changes": 11,
+          "alerts": 27,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1999,
+        "strong": 40,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 158308
+    },
+    {
+      "at": "2026-12-24T01:07:56.056Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5011,
+          "changes": 0,
+          "alerts": 29,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10363,
+          "changes": 9,
+          "alerts": 20,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1983,
+        "strong": 41,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 184966
+    },
+    {
+      "at": "2026-12-23T20:50:17.707Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5064,
+          "changes": 11,
+          "alerts": 45,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10407,
+          "changes": 34,
+          "alerts": 25,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2010,
+        "strong": 41,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 187610
+    },
+    {
+      "at": "2026-12-23T15:01:52.485Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5048,
+          "changes": 5,
+          "alerts": 53,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10453,
+          "changes": 19,
+          "alerts": 30,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2026,
+        "strong": 40,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 169530
+    },
+    {
+      "at": "2026-12-23T07:01:46.690Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 4992,
+          "changes": 222,
+          "alerts": 84,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10285,
+          "changes": 24,
+          "alerts": 36,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1999,
+        "strong": 41,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 177708
+    },
+    {
+      "at": "2026-12-23T00:59:30.999Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5028,
+          "changes": 7,
+          "alerts": 35,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10306,
+          "changes": 1,
+          "alerts": 19,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2027,
+        "strong": 40,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 191654
+    },
+    {
+      "at": "2026-12-22T20:39:52.985Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5076,
+          "changes": 5,
+          "alerts": 40,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10364,
+          "changes": 30,
+          "alerts": 23,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2053,
+        "strong": 41,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 163801
+    },
+    {
+      "at": "2026-12-22T14:46:40.108Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5125,
+          "changes": 11,
+          "alerts": 53,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10446,
+          "changes": 20,
+          "alerts": 33,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2099,
+        "strong": 43,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 227288
+    },
+    {
+      "at": "2026-12-22T06:31:25.564Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 4956,
+          "changes": 260,
+          "alerts": 215,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10352,
+          "changes": 79,
+          "alerts": 50,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2045,
+        "strong": 43,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 181597
+    },
+    {
+      "at": "2026-12-22T00:00:39.270Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 4996,
+          "changes": 165,
+          "alerts": 167,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10377,
+          "changes": 8,
+          "alerts": 18,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1935,
+        "strong": 30,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 277756
+    },
+    {
+      "at": "2026-12-21T17:31:43.460Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5064,
+          "changes": 9,
+          "alerts": 9,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10432,
+          "changes": 24,
+          "alerts": 23,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1861,
+        "strong": 33,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 211166
+    },
+    {
+      "at": "2026-12-21T07:41:57.069Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5032,
+          "changes": 381,
+          "alerts": 6,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10407,
+          "changes": 28,
+          "alerts": 29,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1853,
+        "strong": 33,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 179660
+    },
+    {
+      "at": "2026-12-21T01:27:26.574Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5033,
+          "changes": 0,
+          "alerts": 41,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10413,
+          "changes": 1,
+          "alerts": 17,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2098,
+        "strong": 74,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 189685
+    },
+    {
+      "at": "2026-12-20T22:06:13.877Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5086,
+          "changes": 0,
+          "alerts": 41,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10464,
+          "changes": 1,
+          "alerts": 17,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2117,
+        "strong": 46,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 203527
+    },
+    {
+      "at": "2026-12-20T18:42:20.001Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5129,
+          "changes": 0,
+          "alerts": 42,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10503,
+          "changes": 11,
+          "alerts": 21,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2150,
+        "strong": 46,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 203336
+    },
+    {
+      "at": "2026-12-20T14:02:32.487Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5187,
+          "changes": 7,
+          "alerts": 47,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10564,
+          "changes": 13,
+          "alerts": 29,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2178,
+        "strong": 47,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 193372
+    },
+    {
+      "at": "2026-12-20T07:33:25.423Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5057,
+          "changes": 0,
+          "alerts": 44,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10398,
+          "changes": 10,
+          "alerts": 29,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2161,
+        "strong": 79,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 178835
+    },
+    {
+      "at": "2026-12-20T01:39:38.542Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5057,
+          "changes": 0,
+          "alerts": 45,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10402,
+          "changes": 4,
+          "alerts": 19,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2164,
+        "strong": 79,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 182171
+    },
+    {
+      "at": "2026-12-19T22:44:47.674Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5094,
+          "changes": 0,
+          "alerts": 45,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10432,
+          "changes": 6,
+          "alerts": 22,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2173,
+        "strong": 79,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 194732
+    },
+    {
+      "at": "2026-12-19T19:43:04.541Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5128,
+          "changes": 134,
+          "alerts": 145,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10456,
+          "changes": 6,
+          "alerts": 20,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2185,
+        "strong": 79,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 340114
+    },
+    {
+      "at": "2026-12-19T16:00:04.459Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5157,
+          "changes": 3,
+          "alerts": 16,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10498,
+          "changes": 12,
+          "alerts": 29,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2123,
+        "strong": 50,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 308333
+    },
+    {
+      "at": "2026-12-19T11:27:01.704Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5174,
+          "changes": 0,
+          "alerts": 15,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10464,
+          "changes": 264,
+          "alerts": 37,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2132,
+        "strong": 49,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 182404
+    },
+    {
+      "at": "2026-12-19T05:54:24.598Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5174,
+          "changes": 235,
+          "alerts": 206,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10482,
+          "changes": 87,
+          "alerts": 32,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2130,
+        "strong": 49,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 177216
+    },
+    {
+      "at": "2026-12-19T00:47:46.600Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5182,
+          "changes": 391,
+          "alerts": 149,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10485,
+          "changes": 12,
+          "alerts": 20,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1981,
+        "strong": 32,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 190897
+    },
+    {
+      "at": "2026-12-18T21:16:16.107Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5219,
+          "changes": 0,
+          "alerts": 4,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10534,
+          "changes": 6,
+          "alerts": 31,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1904,
+        "strong": 34,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 232762
+    },
+    {
+      "at": "2026-12-18T17:26:03.305Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5236,
+          "changes": 7,
+          "alerts": 6,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10541,
+          "changes": 279,
+          "alerts": 172,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1905,
+        "strong": 34,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 205638
+    },
+    {
+      "at": "2026-12-18T11:56:25.599Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5228,
+          "changes": 0,
+          "alerts": 4,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10523,
+          "changes": 213,
+          "alerts": 76,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1741,
+        "strong": 15,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 194402
+    },
+    {
+      "at": "2026-12-18T05:44:16.933Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5235,
+          "changes": 1090,
+          "alerts": 270,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10495,
+          "changes": 1239,
+          "alerts": 234,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1741,
+        "strong": 15,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 182056
+    },
+    {
+      "at": "2026-12-18T00:10:59.294Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5256,
+          "changes": 0,
+          "alerts": 12,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10513,
+          "changes": 19,
+          "alerts": 17,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2114,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 203614
+    },
+    {
+      "at": "2026-12-17T20:55:42.637Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5301,
+          "changes": 0,
+          "alerts": 12,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10553,
+          "changes": 8,
+          "alerts": 19,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2145,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 187364
+    },
+    {
+      "at": "2026-12-17T16:46:55.638Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5344,
+          "changes": 3,
+          "alerts": 13,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10572,
+          "changes": 13,
+          "alerts": 20,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2157,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 208158
+    },
+    {
+      "at": "2026-12-17T10:17:18.759Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5391,
+          "changes": 0,
+          "alerts": 12,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10543,
+          "changes": 331,
+          "alerts": 27,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2173,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 210594
+    },
+    {
+      "at": "2026-12-17T03:24:35.873Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5391,
+          "changes": 285,
+          "alerts": 107,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10613,
+          "changes": 1,
+          "alerts": 18,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2159,
+        "strong": 23,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 174752
+    },
+    {
+      "at": "2026-12-16T23:10:07.580Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5408,
+          "changes": 360,
+          "alerts": 72,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10627,
+          "changes": 5,
+          "alerts": 20,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2180,
+        "strong": 22,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 206881
+    },
+    {
+      "at": "2026-12-16T16:13:10.145Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5445,
+          "changes": 140,
+          "alerts": 91,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10652,
+          "changes": 56,
+          "alerts": 43,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2180,
+        "strong": 23,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 235397
+    },
+    {
+      "at": "2026-12-16T05:08:47.315Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5454,
+          "changes": 314,
+          "alerts": 107,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10592,
+          "changes": 36,
+          "alerts": 23,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2165,
+        "strong": 25,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 214295
+    },
+    {
+      "at": "2026-12-15T11:08:45.607Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5048,
+          "changes": 707,
+          "alerts": 226,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10264,
+          "changes": 77,
+          "alerts": 42,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2140,
+        "strong": 27,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 202132
+    },
+    {
+      "at": "2026-12-14T13:40:15.618Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5100,
+          "changes": 481,
+          "alerts": 284,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10316,
+          "changes": 237,
+          "alerts": 22,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2126,
+        "strong": 25,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 198200
+    },
+    {
+      "at": "2026-12-13T23:59:13.473Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5112,
+          "changes": 1,
+          "alerts": 10,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10339,
+          "changes": 9,
+          "alerts": 17,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2128,
+        "strong": 31,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 229797
+    },
+    {
+      "at": "2026-12-13T08:04:44.082Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5263,
+          "changes": 1,
+          "alerts": 10,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 3117,
+          "changes": 10,
+          "alerts": 0,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1451,
+        "strong": 20,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 199032
+    },
+    {
+      "at": "2026-12-12T19:15:04.283Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5318,
+          "changes": 10,
+          "alerts": 19,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10471,
+          "changes": 529,
+          "alerts": 47,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2218,
+        "strong": 33,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 211831
+    },
+    {
+      "at": "2026-12-12T03:35:33.664Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5228,
+          "changes": 699,
+          "alerts": 237,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10432,
+          "changes": 236,
+          "alerts": 38,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2207,
+        "strong": 32,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 197977
+    },
+    {
+      "at": "2026-12-11T10:06:39.066Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5241,
+          "changes": 958,
+          "alerts": 203,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10413,
+          "changes": 569,
+          "alerts": 253,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2092,
+        "strong": 23,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 176269
+    },
+    {
+      "at": "2026-12-10T19:59:34.799Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5292,
+          "changes": 10,
+          "alerts": 15,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10450,
+          "changes": 537,
+          "alerts": 262,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2044,
+        "strong": 16,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 278793
+    },
+    {
+      "at": "2026-12-10T04:25:01.027Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5259,
+          "changes": 603,
+          "alerts": 295,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10484,
+          "changes": 1100,
+          "alerts": 208,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1838,
+        "strong": 11,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 187102
+    },
+    {
+      "at": "2026-12-09T13:14:03.356Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5277,
+          "changes": 554,
+          "alerts": 91,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10440,
+          "changes": 364,
+          "alerts": 89,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2024,
+        "strong": 28,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 221821
+    },
+    {
+      "at": "2026-12-09T01:23:55.443Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5228,
+          "changes": 192,
+          "alerts": 33,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10419,
+          "changes": 7,
+          "alerts": 8,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2160,
+        "strong": 27,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 201646
+    },
+    {
+      "at": "2026-12-08T15:18:45.138Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5353,
+          "changes": 14,
+          "alerts": 24,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10383,
+          "changes": 52,
+          "alerts": 29,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2134,
+        "strong": 28,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 202172
+    },
+    {
+      "at": "2026-12-08T03:58:32.121Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5211,
+          "changes": 522,
+          "alerts": 221,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10408,
+          "changes": 96,
+          "alerts": 6,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2093,
+        "strong": 26,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 193814
+    },
+    {
+      "at": "2026-12-07T14:38:41.780Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5261,
+          "changes": 0,
+          "alerts": 0,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10440,
+          "changes": 147,
+          "alerts": 50,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2062,
+        "strong": 31,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 200535
+    },
+    {
+      "at": "2026-12-07T03:43:28.506Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5264,
+          "changes": 253,
+          "alerts": 70,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10437,
+          "changes": 119,
+          "alerts": 8,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2058,
+        "strong": 31,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 202328
+    },
+    {
+      "at": "2026-12-06T22:26:10.566Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5288,
+          "changes": 0,
+          "alerts": 1,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10467,
+          "changes": 2,
+          "alerts": 20,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2135,
+        "strong": 35,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 185730
+    },
+    {
+      "at": "2026-12-06T15:10:57.557Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5363,
+          "changes": 0,
+          "alerts": 2,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10532,
+          "changes": 6,
+          "alerts": 23,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2162,
+        "strong": 35,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 195861
+    },
+    {
+      "at": "2026-12-06T05:40:06.399Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5354,
+          "changes": 0,
+          "alerts": 0,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10502,
+          "changes": 13,
+          "alerts": 10,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2157,
+        "strong": 33,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 198943
+    },
+    {
+      "at": "2026-12-05T23:47:34.196Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5365,
+          "changes": 2,
+          "alerts": 2,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10504,
+          "changes": 2,
+          "alerts": 22,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2165,
+        "strong": 33,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 203483
+    },
+    {
+      "at": "2026-12-05T17:43:34.652Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5436,
+          "changes": 4,
+          "alerts": 12,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10572,
+          "changes": 6,
+          "alerts": 26,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2199,
+        "strong": 33,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 287362
+    },
+    {
+      "at": "2026-12-05T08:44:56.080Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5335,
+          "changes": 148,
+          "alerts": 90,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10386,
+          "changes": 26,
+          "alerts": 23,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2179,
+        "strong": 36,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 171553
+    },
+    {
+      "at": "2026-12-05T00:36:07.704Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5343,
+          "changes": 30,
+          "alerts": 28,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10391,
+          "changes": 32,
+          "alerts": 13,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2126,
+        "strong": 36,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 179577
+    },
+    {
+      "at": "2026-12-04T17:48:55.997Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5379,
+          "changes": 18,
+          "alerts": 21,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10424,
+          "changes": 90,
+          "alerts": 30,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2114,
+        "strong": 36,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 224705
+    },
+    {
+      "at": "2026-12-04T08:58:13.440Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5159,
+          "changes": 1314,
+          "alerts": 342,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10197,
+          "changes": 362,
+          "alerts": 49,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2059,
+        "strong": 34,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 160245
+    },
+    {
+      "at": "2026-12-03T16:16:19.515Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5287,
+          "changes": 958,
+          "alerts": 364,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10332,
+          "changes": 399,
+          "alerts": 94,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2194,
+        "strong": 33,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 195324
+    },
+    {
+      "at": "2026-12-02T13:31:20.257Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5301,
+          "changes": 456,
+          "alerts": 144,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10390,
+          "changes": 1452,
+          "alerts": 492,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2082,
+        "strong": 33,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 196779
+    },
+    {
+      "at": "2026-12-01T15:47:50.401Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5167,
+          "changes": 653,
+          "alerts": 78,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10289,
+          "changes": 282,
+          "alerts": 40,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1832,
+        "strong": 17,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 176924
+    },
+    {
+      "at": "2026-11-30T23:59:34.336Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5076,
+          "changes": 20,
+          "alerts": 12,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10194,
+          "changes": 5,
+          "alerts": 5,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2027,
+        "strong": 18,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 225886
+    },
+    {
+      "at": "2026-11-30T10:59:03.296Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5091,
+          "changes": 550,
+          "alerts": 311,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10167,
+          "changes": 46,
+          "alerts": 7,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1996,
+        "strong": 18,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 220135
+    },
+    {
+      "at": "2026-11-30T01:34:13.566Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5091,
+          "changes": 20,
+          "alerts": 19,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10161,
+          "changes": 17,
+          "alerts": 7,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1859,
+        "strong": 21,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 186760
+    },
+    {
+      "at": "2026-11-29T19:29:30.471Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5134,
+          "changes": 0,
+          "alerts": 2,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10194,
+          "changes": 2,
+          "alerts": 9,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1848,
+        "strong": 21,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 190962
+    },
+    {
+      "at": "2026-11-29T11:27:30.779Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5161,
+          "changes": 0,
+          "alerts": 0,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10233,
+          "changes": 15,
+          "alerts": 8,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1865,
+        "strong": 21,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 178963
+    },
+    {
+      "at": "2026-11-29T02:46:38.223Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5161,
+          "changes": 0,
+          "alerts": 0,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10247,
+          "changes": 5,
+          "alerts": 10,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1876,
+        "strong": 22,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 161643
+    },
+    {
+      "at": "2026-11-28T21:30:44.706Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5189,
+          "changes": 6,
+          "alerts": 1,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10276,
+          "changes": 10,
+          "alerts": 10,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1867,
+        "strong": 22,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 218853
+    },
+    {
+      "at": "2026-11-28T13:51:43.557Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5163,
+          "changes": 0,
+          "alerts": 0,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10169,
+          "changes": 263,
+          "alerts": 18,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1871,
+        "strong": 24,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 161042
+    },
+    {
+      "at": "2026-11-28T04:50:36.804Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5155,
+          "changes": 56,
+          "alerts": 14,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10140,
+          "changes": 40,
+          "alerts": 11,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1870,
+        "strong": 23,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 189536
+    },
+    {
+      "at": "2026-11-27T23:11:41.684Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5167,
+          "changes": 76,
+          "alerts": 10,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10148,
+          "changes": 50,
+          "alerts": 11,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1862,
+        "strong": 22,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 179693
+    },
+    {
+      "at": "2026-11-27T14:40:23.466Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5208,
+          "changes": 7,
+          "alerts": 14,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10180,
+          "changes": 454,
+          "alerts": 62,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1863,
+        "strong": 22,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 213205
+    },
+    {
+      "at": "2026-11-27T04:44:53.945Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5161,
+          "changes": 940,
+          "alerts": 237,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10150,
+          "changes": 42,
+          "alerts": 11,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1830,
+        "strong": 21,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 202764
+    },
+    {
+      "at": "2026-11-26T22:46:38.773Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5186,
+          "changes": 0,
+          "alerts": 0,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10180,
+          "changes": 38,
+          "alerts": 39,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1911,
+        "strong": 23,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 172074
+    },
+    {
+      "at": "2026-11-26T13:31:33.174Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5260,
+          "changes": 9,
+          "alerts": 16,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10240,
+          "changes": 451,
+          "alerts": 47,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1934,
+        "strong": 22,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 201275
+    },
+    {
+      "at": "2026-11-26T03:55:34.206Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5096,
+          "changes": 588,
+          "alerts": 157,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10143,
+          "changes": 125,
+          "alerts": 124,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1870,
+        "strong": 20,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 187888
+    },
+    {
+      "at": "2026-11-25T21:53:51.124Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5107,
+          "changes": 1,
+          "alerts": 5,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10159,
+          "changes": 212,
+          "alerts": 46,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1780,
+        "strong": 13,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 180349
+    },
+    {
+      "at": "2026-11-25T12:04:23.420Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5091,
+          "changes": 262,
+          "alerts": 43,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10157,
+          "changes": 1808,
+          "alerts": 393,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 1762,
+        "strong": 12,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 185843
+    },
+    {
+      "at": "2026-11-25T02:41:47.198Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5073,
+          "changes": 16,
+          "alerts": 3,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10169,
+          "changes": 8,
+          "alerts": 8,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2209,
+        "strong": 39,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 202787
+    },
+    {
+      "at": "2026-11-24T18:04:59.891Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5122,
+          "changes": 11,
+          "alerts": 15,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10185,
+          "changes": 735,
+          "alerts": 15,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2203,
+        "strong": 38,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 174078
+    },
+    {
+      "at": "2026-11-24T06:15:08.300Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5019,
+          "changes": 385,
+          "alerts": 127,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10148,
+          "changes": 255,
+          "alerts": 7,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2161,
+        "strong": 35,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 184449
+    },
+    {
+      "at": "2026-11-23T22:09:31.582Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5039,
+          "changes": 122,
+          "alerts": 4,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10169,
+          "changes": 1,
+          "alerts": 10,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2167,
+        "strong": 51,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 182489
+    },
+    {
+      "at": "2026-11-23T10:20:07.124Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5084,
+          "changes": 106,
+          "alerts": 45,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10209,
+          "changes": 351,
+          "alerts": 15,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2159,
+        "strong": 41,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 166825
+    },
+    {
+      "at": "2026-11-23T01:56:15.671Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5084,
+          "changes": 39,
+          "alerts": 12,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10201,
+          "changes": 4,
+          "alerts": 13,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2134,
+        "strong": 41,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 167972
+    },
+    {
+      "at": "2026-11-22T21:30:02.986Z",
+      "results": {
+        "may-gualeguaychu": {
+          "ok": true,
+          "products": 5116,
+          "changes": 0,
+          "alerts": 0,
+          "sent": 0
+        },
+        "min": {
+          "ok": true,
+          "products": 10236,
+          "changes": 11,
+          "alerts": 16,
+          "sent": 0
+        }
+      },
+      "opp": {
+        "total": 2140,
+        "strong": 42,
+        "sent": 0
+      },
+      "ok": true,
+      "ms": 191741
+    }
+  ],
+  "consecutiveFailures": 0,
+  "lastRun": "2026-12-26T13:59:23.390Z",
+  "sources": {
+    "min": {
+      "ok": true,
+      "label": "🛒 MINORISTA · Hiper Gualeguaychú",
+      "lastRun": "2026-12-26T14:07:28.602Z",
+      "lastSuccess": "2026-12-26T14:07:28.602Z",
+      "lastError": null,
+      "consecutiveFailures": 0,
+      "products": 10323,
+      "priceChanges": 13,
+      "warnings": [],
+      "categories": [
+        "161",
+        "222",
+        "255",
+        "292",
+        "336",
+        "347",
+        "359",
+        "402",
+        "451",
+        "471"
+      ],
+      "kind": "minorista",
+      "name": "Hiper Gualeguaychú",
+      "store": "Hiper Gualeguaychú"
+    },
+    "may-gualeguaychu": {
+      "kind": "mayorista",
+      "name": "GUALEGUAYCHU",
+      "label": "🏪 MAYORISTA · Maxi GUALEGUAYCHU",
+      "ok": true,
+      "lastRun": "2026-12-26T14:07:28.338Z",
+      "lastSuccess": "2026-12-26T14:07:28.338Z",
+      "lastError": null,
+      "consecutiveFailures": 0,
+      "products": 5191,
+      "priceChanges": 1,
+      "warnings": [],
+      "cookieVar": "CF_COOKIE",
+      "sessionSource": "CF_COOKIE"
+    }
+  },
+  "updatedAt": "2026-12-26T13:59:23.390Z",
+  "channels": {
+    "telegram": false,
+    "ntfy": false,
+    "discord": false
+  },
+  "intervalMinutes": 30,
+  "ok": true,
+  "cookies": [
+    {
+      "var": "CF_COOKIE",
+      "ok": true,
+      "branch": "GUALEGUAYCHU",
+      "source": "CF_COOKIE"
+    }
+  ],
+  "opportunities": {
+    "total": 1912,
+    "strong": 21,
+    "sent": 0
+  }
+}
